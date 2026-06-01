@@ -1,0 +1,77 @@
+# Python
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+
+venv/
+.venv/
+env/
+ENV/
+
+# Jupyter
+
+.ipynb_checkpoints/
+
+# VS Code
+
+.vscode/
+
+# PyCharm
+
+.idea/
+
+# OS Files
+
+.DS_Store
+Thumbs.db
+
+# Logs
+
+*.log
+
+# TensorFlow / Keras
+
+logs/
+checkpoints/
+*.h5
+*.keras
+
+# Build
+
+build/
+dist/
+*.egg-info/
+
+# Testing
+
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment Variables
+
+.env
+
+# Generated Data
+
+data/*.tmp
+data/*.cache
+
+# Matplotlib
+
+*.png
+*.jpg
+*.jpeg
+
+# Model Artifacts
+
+models/saved_models/
+saved_models/
+
+# Temporary Files
+
+temp/
+tmp/
